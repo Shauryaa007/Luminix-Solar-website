@@ -5,6 +5,7 @@ import img3 from './completed-project/img3.jpg';
 import img4 from './completed-project/img4.jpg';
 import img5 from './completed-project/img5.jpg';
 import img6 from './completed-project/img6.jpg';
+import img7 from './completed-project/img7.jpg';
 import img8 from './completed-project/img8.png';
 import img9 from './completed-project/img9.png';
 // import img11 from './completed-project/img11.png';
@@ -423,6 +424,18 @@ export const COMPLETED_PROJECTS: CompletedProject[] = [
     image: img9,
     installationDate: "October 2025",
     description: "High-capacity elevated solar shed structure powering micro food processing machinery under the PMFME scheme.",
+  },
+  {
+    id: "proj-9",
+    title: "Rooftop Solar Installation",
+    customerName: "Mridula Awasthi",
+    category: "Residential",
+    location: "Lucknow, Uttar Pradesh",
+    capacity: "3 kW On-Grid System",
+    annualGeneration: "5,940 kWh / Year",
+    image: img7,
+    installationDate: "July 2026",
+    description: "Elevated customized pergola structure providing usable shaded terrace space alongside 92% electricity generation.",
   },
   // {
   //   id: "proj-9",
